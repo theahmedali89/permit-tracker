@@ -5,7 +5,7 @@ import { PublicPage } from "../_components/PublicPage";
 const PAGE_URL = "https://permitwarden.com/tools";
 const TITLE = "Free Permit Tools for Contractors";
 const DESCRIPTION =
-  "Free permit tools for U.S. contractors: timeline calculator, fee & cost-of-delay calculator, parcel lookup, license lookup, and noise ordinance lookup.";
+  "Free permit tools for U.S. contractors: timeline calculator, fee & cost-of-delay calculator, parcel lookup, license lookup, noise ordinance lookup, and permit exemption checker.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -52,6 +52,12 @@ const TOOLS: Array<[string, string, string, boolean?]> = [
     "Pick your city and see instantly whether your shed, fence, or pergola project needs a permit, with the official rule linked.",
     "/tools/shed-permit-checker",
   ],
+  [
+    "Permit exemption checker",
+    "Florida only: check whether minor single-family work under $7,500 is exempt from a building permit under HB 803, plus verified shed and fence checks for other states.",
+    "/tools/permit-exemption-checker",
+    true,
+  ],
 ];
 
 export default function ToolsHubPage() {
@@ -61,7 +67,7 @@ export default function ToolsHubPage() {
       title="Free permit tools"
       intro={
         <p>
-          Six free tools for U.S. contractors — lookups and calculators built
+          Seven free tools for U.S. contractors — lookups and calculators built
           on the same verified AHJ data as the tracker. No account, no email
           address, no credit card.
         </p>

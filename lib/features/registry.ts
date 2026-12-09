@@ -132,6 +132,16 @@ export const FEATURE_REGISTRY: FeatureEntry[] = [
       "Reads regulation data in-memory (REGULATION_DATA via lib/shared/jurisdiction-data) and fine schedules from lib/shared/fine-schedules; it does NOT query a jurisdiction_regulations DB table.",
   },
   {
+    id: "exemption-checker",
+    name: "Permit Exemption Checker (Florida HB 803 + general check)",
+    routes: ["/tools/permit-exemption-checker"],
+    tables: [],
+    envKeys: [],
+    enabled: true,
+    notes:
+      "Self-contained rules in lib/features/exemption-checker (HB 803 verified 2026-11-25; 20-city general data copied from noise-shed, verified 2026-11-03). No DB tables.",
+  },
+  {
     id: "billing",
     name: "Billing & Plan Enforcement",
     routes: [

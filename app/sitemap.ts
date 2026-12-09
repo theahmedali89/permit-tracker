@@ -49,6 +49,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     staticEntry("/tools/license-lookup", 0.8, "monthly"),
     staticEntry("/tools/noise-ordinance-lookup", 0.8, "monthly"),
     staticEntry("/tools/shed-permit-checker", 0.8, "monthly"),
+    staticEntry("/tools/permit-exemption-checker", 0.8, "monthly"),
     ...CITIES.map((c) =>
       staticEntry(`/tools/noise-ordinance/${c.slug}`, 0.7, "monthly")
     ),
