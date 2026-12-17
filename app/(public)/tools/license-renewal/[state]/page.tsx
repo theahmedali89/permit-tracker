@@ -90,6 +90,172 @@ const STATES = {
       ["Does Tennessee require continuing education for contractor renewal?", "BC-A and BC-A/r licensees need 8 hours of continuing education every renewal cycle, per the Board."],
     ],
   },
+  utah: {
+    name: "Utah",
+    title: "Utah Contractor License Renewal — DOPL Fee, CE & Deadline",
+    answer:
+      "Utah contractor licenses renew with DOPL every 2 years and expire November 30 of odd years. Renewal is $129 and requires 6 hours of continuing education per cycle.",
+    authority: "Division of Professional Licensing (DOPL), Utah Department of Commerce.",
+    rows: [
+      ["Renewal cycle", "Every 2 years; expires November 30 of odd-numbered years"],
+      ["Renewal fee", "$129 total ($128 renewal + $1 e-library fee)"],
+      ["Continuing education", "6 hours per 2-year cycle: 3 core + 3 core/professional, max 3 online"],
+      ["If you miss the deadline", "No practice grace. Reinstate within 30 days +$20/license; 30 days to 2 years +$50/license; after 2 years, new application"],
+    ],
+    portal: "https://utahdoc.mylicenseone.com/",
+    portalLabel: "Renew at DOPL MyLicenseOne",
+    notes: [
+      "Every Utah contractor license shares the same November 30 odd-year deadline, so CE courses fill up in the fall — finish hours early.",
+      "Permit Warden can warn you before the deadline so reinstatement fees never apply.",
+    ],
+    sources: [["Utah DOPL — Contractor licensing", "https://dopl.utah.gov/contracting/"]],
+    faq: [
+      ["When does a Utah contractor license expire?", "November 30 of odd-numbered years, on a 2-year cycle."],
+      ["How much CE does Utah require for contractor renewal?", "6 hours per cycle: 3 core hours plus 3 core or professional hours, with at most 3 hours online."],
+    ],
+  },
+  florida: {
+    name: "Florida",
+    title: "Florida Contractor License Renewal — DBPR Fee, CE & Deadline",
+    answer:
+      "Florida certified contractor licenses renew with DBPR every 2 years by August 31 of even years. Active renewal is $205 and requires 14 hours of continuing education per biennium.",
+    authority: "Construction Industry Licensing Board, Florida Department of Business and Professional Regulation (DBPR).",
+    rows: [
+      ["Renewal cycle", "Every 2 years; certified by Aug 31 even years, registered by Aug 31 odd years"],
+      ["Certified active renewal fee", "$205 ($255 with a qualified business)"],
+      ["Certified inactive renewal fee", "$55"],
+      ["Continuing education", "14 hours per biennium, including safety, workers' comp, business, advanced, and laws/rules topics"],
+      ["Late renewal", "Delinquent licensees may not practice; $25 late fee applies"],
+    ],
+    portal: "https://www2.MyFloridaLicense.com/",
+    portalLabel: "Renew at MyFloridaLicense.com",
+    notes: [
+      "Specified trades also need wind mitigation hours inside the 14-hour requirement.",
+      "Registered contractor renewal fees are set locally in some cases — confirm yours in the DBPR portal before paying.",
+    ],
+    sources: [["Florida DBPR — Construction Industry Licensing Board", "https://www2.myfloridalicense.com/construction-industry/"]],
+    faq: [
+      ["How much is Florida certified contractor renewal?", "Active certified renewal is $205, or $255 with a qualified business. Inactive renewal is $55."],
+      ["How many CE hours does Florida require?", "14 hours per biennium for certified contractors."],
+    ],
+  },
+  georgia: {
+    name: "Georgia",
+    title: "Georgia Contractor License Renewal — Fee, CE & June 30 Deadline",
+    answer:
+      "Georgia residential and commercial general contractor licenses renew biennially by June 30 of even years. The renewal fee is $100, with CE required for residential classifications.",
+    authority: "State Licensing Board for Residential and Commercial General Contractors, Georgia Secretary of State.",
+    rows: [
+      ["Renewal cycle", "Every 2 years; due June 30 of even-numbered years"],
+      ["Renewal fee", "$100"],
+      ["Continuing education", "Residential Basic: 3 hrs/yr. Residential-Light Commercial: 6 hrs/yr"],
+      ["Late renewal", "Late window through December 31 (6 months); unrenewed after that, the license is revoked in effect"],
+    ],
+    portal: "https://goals.sos.ga.gov/",
+    portalLabel: "Renew at GOALS (SOS)",
+    notes: [
+      "CE completion is reported through CE Broker from January 1, 2026 — confirm your hours show before you renew.",
+      "The 6-month late window is not a grace to keep working; renew before June 30 to stay clean.",
+    ],
+    sources: [["Georgia SOS — Contractor licensing board", "https://sos.ga.gov/state-licensing-board-residential-and-commercial-general-contractors"]],
+    faq: [
+      ["When is Georgia contractor license renewal due?", "June 30 of even-numbered years, every 2 years, with a $100 renewal fee."],
+      ["Does Georgia require CE for contractor renewal?", "Residential Basic needs 3 hours per year and Residential-Light Commercial 6 hours per year."],
+    ],
+  },
+  "new-jersey": {
+    name: "New Jersey",
+    title: "NJ Home Improvement Contractor Registration Renewal — Fee & Deadline",
+    answer:
+      "New Jersey home improvement contractors renew their HICB registration annually by March 31. The renewal fee is $90 through the NJ MyLicense portal. It is a registration, not a license.",
+    authority: "Division of Consumer Affairs, NJ Office of the Attorney General (Home Improvement Contractor registration).",
+    rows: [
+      ["Renewal cycle", "Annual; renew by March 31"],
+      ["Renewal fee", "$90 (non-refundable)"],
+      ["Late renewal", "April: +$25 late fee ($115 total). Unrenewed by about May 1, registration expires; reinstatement $140"],
+    ],
+    portal: "https://newjersey.mylicense.com/",
+    portalLabel: "Renew at NJ MyLicense",
+    notes: [
+      "Calling NJ registration a 'license' is officially deceptive per the Division of Consumer Affairs — advertise your registration number as registration.",
+      "Annual renewal sneaks up fast; set a February reminder every year.",
+    ],
+    sources: [["NJ Division of Consumer Affairs — Home improvement contractors", "https://www.njconsumeraffairs.gov/hic/Pages/default.aspx"]],
+    faq: [
+      ["How much is NJ home improvement contractor renewal?", "$90 per year, due by March 31, with a $25 late fee in April."],
+      ["Is New Jersey contractor registration a license?", "No. New Jersey registers home improvement contractors; it does not license them."],
+    ],
+  },
+  washington: {
+    name: "Washington",
+    title: "Washington Contractor Registration Renewal — L&I Fee & Portal",
+    answer:
+      "Washington contractors renew their L&I registration every 2 years. The renewal fee is $150.20, paid online with your 12-digit registration number and UBI.",
+    authority: "Washington State Department of Labor & Industries (L&I). Washington registers contractors; it does not license general contractors.",
+    rows: [
+      ["Renewal cycle", "Every 2 years"],
+      ["Renewal fee", "$150.20"],
+      ["Reinstatement fee", "$70.90 if the registration has lapsed"],
+      ["Where to renew", "L&I online renewal with 12-digit number + UBI"],
+    ],
+    portal: "https://secure.lni.wa.gov/verify/",
+    portalLabel: "Renew and verify at L&I",
+    notes: [
+      "Keep your bond and insurance current — L&I registration depends on both staying active.",
+      "Verify any Washington contractor's registration status free through the L&I lookup before hiring.",
+    ],
+    sources: [["WA L&I — Contractor registration", "https://www.lni.wa.gov/licensing-permits/contractors/"]],
+    faq: [
+      ["How much is Washington contractor registration renewal?", "$150.20 every 2 years through L&I."],
+      ["Does Washington license general contractors?", "No. Washington registers contractors with L&I and requires a bond and insurance."],
+    ],
+  },
+  iowa: {
+    name: "Iowa",
+    title: "Iowa Contractor Registration Renewal — DIAL Fee & Options",
+    answer:
+      "Iowa contractors renew their DIAL registration for $50 per year or $150 for a 3-year term, online through Iowa DIAL.",
+    authority: "Iowa Department of Inspections, Appeals, and Licensing (DIAL), Contractor Registration.",
+    rows: [
+      ["Renewal options", "1-year term $50, or 3-year term $150"],
+      ["Where to renew", "DIAL online contractor registration"],
+      ["Note", "Plumbing/mechanical licensing is a separate PMSB credential with its own fees"],
+    ],
+    portal: "https://dial.iowa.gov/",
+    portalLabel: "Renew at Iowa DIAL",
+    notes: [
+      "The 3-year option removes two renewal deadlines — fewer chances to lapse mid-project.",
+      "If you do plumbing or mechanical work, track the separate PMSB license on its own cycle.",
+    ],
+    sources: [["Iowa DIAL — Contractor registration", "https://dial.iowa.gov/"]],
+    faq: [
+      ["How much is Iowa contractor registration renewal?", "$50 for 1 year or $150 for a 3-year term through DIAL."],
+    ],
+  },
+  wisconsin: {
+    name: "Wisconsin",
+    title: "Wisconsin Dwelling Contractor Renewal — DSPS Fees & CE",
+    answer:
+      "Wisconsin dwelling contractor business credentials renew yearly for $25; the qualifier credential renews every 2 years for $30 with 12 hours of continuing education.",
+    authority: "Wisconsin Department of Safety and Professional Services (DSPS).",
+    rows: [
+      ["Business credential", "Renews yearly, $25"],
+      ["Qualifier credential", "Renews every 2 years, $30"],
+      ["Continuing education", "Qualifier: 12 hours per cycle"],
+      ["Late items", "Late CE fee $25; reinstatement $200"],
+      ["Where to renew", "DSPS LicensE portal"],
+    ],
+    portal: "https://license.wi.gov/",
+    portalLabel: "Renew at DSPS LicensE",
+    notes: [
+      "Business and qualifier credentials run on different cycles — track both dates separately.",
+      "A lapsed qualifier can block permits even when the business credential is current.",
+    ],
+    sources: [["Wisconsin DSPS — Dwelling contractor", "https://dsps.wi.gov/Pages/Professions/DwellingContractor/Default.aspx"]],
+    faq: [
+      ["How much is Wisconsin dwelling contractor renewal?", "Business credential $25 yearly; qualifier $30 every 2 years with 12 hours of CE."],
+    ],
+  },
 } as const;
 
 type Slug = keyof typeof STATES;
