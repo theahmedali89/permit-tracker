@@ -285,38 +285,66 @@ export default function LandingPage() {
         </section>
 
         {/* Footer */}
-        <footer className="border-t border-gray-200 py-10 dark:border-white/10">
-          <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6">
-            <div className="flex items-center gap-2.5">
-              <Image src="/logo-mark.png" alt="Permit Warden" width={32} height={32} className="h-8 w-8 rounded-lg shadow" />
-              <span className="font-bold">Permit <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Warden</span></span>
+        <footer className="border-t border-gray-200 py-12 dark:border-white/10">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="grid gap-10 md:grid-cols-5">
+              <div>
+                <div className="flex items-center gap-2.5">
+                  <Image src="/logo-mark.png" alt="Permit Warden" width={32} height={32} className="h-8 w-8 rounded-lg shadow" />
+                  <span className="font-bold">Permit <span className="bg-gradient-to-r from-blue-600 to-teal-500 bg-clip-text text-transparent">Warden</span></span>
+                </div>
+                <p className="mt-3 text-sm text-gray-500 dark:text-gray-400">
+                  Permit, license, and inspection deadline tracking for U.S. contractors.
+                </p>
+              </div>
+              <nav aria-label="Product">
+                <h3 className="text-sm font-semibold text-gray-900 dark:text-white">Product</h3>
+                <ul className="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+                  <li><Link href="/features" className="hover:text-gray-900 dark:hover:text-white">Features</Link></li>
+                  <li><Link href="/pricing" className="hover:text-gray-900 dark:hover:text-white">Pricing</Link></li>
+                  <li><Link href="/compare/permitwarden-vs-excel" className="hover:text-gray-900 dark:hover:text-white">vs. Excel</Link></li>
+                  <li><Link href="/templates/construction-permit-tracking-spreadsheet" className="hover:text-gray-900 dark:hover:text-white">Free template</Link></li>
+                  <li><Link href="/signup" className="hover:text-gray-900 dark:hover:text-white">Sign up</Link></li>
+                </ul>
+              </nav>
+              <nav aria-label="Free tools">
+                <h3 className="text-sm font-semibold text-gray-900 dark:text-white">Free tools</h3>
+                <ul className="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+                  <li><Link href="/tools" className="hover:text-gray-900 dark:hover:text-white">All tools</Link></li>
+                  <li><Link href="/tools/license-lookup" className="hover:text-gray-900 dark:hover:text-white">License lookup</Link></li>
+                  <li><Link href="/tools/license-renewal/california" className="hover:text-gray-900 dark:hover:text-white">License renewal</Link></li>
+                  <li><Link href="/tools/parcel-lookup" className="hover:text-gray-900 dark:hover:text-white">APN lookup</Link></li>
+                  <li><Link href="/tools/noise-ordinance-lookup" className="hover:text-gray-900 dark:hover:text-white">Noise ordinance lookup</Link></li>
+                  <li><Link href="/tools/shed-permit-checker" className="hover:text-gray-900 dark:hover:text-white">Shed permit checker</Link></li>
+                  <li><Link href="/tools/permit-fee-calculator" className="hover:text-gray-900 dark:hover:text-white">Permit fee calculator</Link></li>
+                  <li><Link href="/tools/permit-timeline-calculator" className="hover:text-gray-900 dark:hover:text-white">Permit timeline calculator</Link></li>
+                </ul>
+              </nav>
+              <nav aria-label="Resources">
+                <h3 className="text-sm font-semibold text-gray-900 dark:text-white">Resources</h3>
+                <ul className="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+                  <li><Link href="/ahj" className="hover:text-gray-900 dark:hover:text-white">AHJ directory</Link></li>
+                  <li><Link href="/blog" className="hover:text-gray-900 dark:hover:text-white">Blog</Link></li>
+                  <li><Link href="/glossary" className="hover:text-gray-900 dark:hover:text-white">Glossary</Link></li>
+                  <li><Link href="/faq" className="hover:text-gray-900 dark:hover:text-white">FAQ</Link></li>
+                  <li><Link href="/verified-sources" className="hover:text-gray-900 dark:hover:text-white">Verified sources</Link></li>
+                  <li><Link href="/solutions/solar" className="hover:text-gray-900 dark:hover:text-white">Solar</Link></li>
+                  <li><Link href="/solutions/roofing" className="hover:text-gray-900 dark:hover:text-white">Roofing</Link></li>
+                  <li><Link href="/solutions/electrical" className="hover:text-gray-900 dark:hover:text-white">Electrical</Link></li>
+                </ul>
+              </nav>
+              <nav aria-label="Company">
+                <h3 className="text-sm font-semibold text-gray-900 dark:text-white">Company</h3>
+                <ul className="mt-3 space-y-2 text-sm text-gray-600 dark:text-gray-400">
+                  <li><Link href="/about" className="hover:text-gray-900 dark:hover:text-white">About</Link></li>
+                  <li><Link href="/contact" className="hover:text-gray-900 dark:hover:text-white">Contact</Link></li>
+                  <li><Link href="/changelog" className="hover:text-gray-900 dark:hover:text-white">Changelog</Link></li>
+                  <li><Link href="/privacy" className="hover:text-gray-900 dark:hover:text-white">Privacy</Link></li>
+                  <li><Link href="/terms" className="hover:text-gray-900 dark:hover:text-white">Terms</Link></li>
+                </ul>
+              </nav>
             </div>
-            <nav className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray-600 dark:text-gray-400">
-              <Link href="/ahj" className="hover:text-gray-900 dark:hover:text-white">AHJ directory</Link>
-              <Link href="/tools" className="hover:text-gray-900 dark:hover:text-white">Free tools</Link>
-              <Link href="/features" className="hover:text-gray-900 dark:hover:text-white">Features</Link>
-              <Link href="/pricing" className="hover:text-gray-900 dark:hover:text-white">Pricing</Link>
-              <Link href="/faq" className="hover:text-gray-900 dark:hover:text-white">FAQ</Link>
-              <Link href="/blog" className="hover:text-gray-900 dark:hover:text-white">Blog</Link>
-              <Link href="/about" className="hover:text-gray-900 dark:hover:text-white">About</Link>
-              <Link href="/contact" className="hover:text-gray-900 dark:hover:text-white">Contact</Link>
-              <Link href="/glossary" className="hover:text-gray-900 dark:hover:text-white">Glossary</Link>
-              <Link href="/verified-sources" className="hover:text-gray-900 dark:hover:text-white">Verified sources</Link>
-              <Link href="/changelog" className="hover:text-gray-900 dark:hover:text-white">Changelog</Link>
-              <Link href="/privacy" className="hover:text-gray-900 dark:hover:text-white">Privacy</Link>
-              <Link href="/terms" className="hover:text-gray-900 dark:hover:text-white">Terms</Link>
-              <Link href="/compare/permitwarden-vs-excel" className="hover:text-gray-900 dark:hover:text-white">vs. Excel</Link>
-              <Link href="/solutions/solar" className="hover:text-gray-900 dark:hover:text-white">Solar</Link>
-              <Link href="/solutions/roofing" className="hover:text-gray-900 dark:hover:text-white">Roofing</Link>
-              <Link href="/solutions/electrical" className="hover:text-gray-900 dark:hover:text-white">Electrical</Link>
-              <Link href="/templates/construction-permit-tracking-spreadsheet" className="hover:text-gray-900 dark:hover:text-white">Free template</Link>
-              <Link href="/tools/parcel-lookup" className="hover:text-gray-900 dark:hover:text-white">APN lookup</Link>
-              <Link href="/tools/license-lookup" className="hover:text-gray-900 dark:hover:text-white">License lookup</Link>
-              <Link href="/tools/noise-ordinance-lookup" className="hover:text-gray-900 dark:hover:text-white">Noise ordinance lookup</Link>
-              <Link href="/tools/shed-permit-checker" className="hover:text-gray-900 dark:hover:text-white">Shed permit checker</Link>
-              <Link href="/signup" className="hover:text-gray-900 dark:hover:text-white">Sign up</Link>
-            </nav>
-            <p className="text-sm text-gray-500 dark:text-gray-500">
+            <p className="mt-10 border-t border-gray-200 pt-6 text-sm text-gray-500 dark:border-white/10">
               © 2026 Permit Warden
             </p>
           </div>
