@@ -41,8 +41,13 @@ export async function generateMetadata({
   const title =
     board.code === "CA"
       ? "California Contractor License Lookup — Verify a License with the CSLB"
-      : `${board.state} Contractor License Lookup — Verify a License with the ${board.boardShort}`;
-  const description = `Verify a ${board.state} contractor's license free with the official ${board.boardName} search. Check license status, classifications, and disciplinary actions before you hire.`;
+      : board.code === "WA"
+        ? "Washington Contractor Lookup — Verify an L&I License"
+        : `${board.state} Contractor License Lookup — Verify a License with the ${board.boardShort}`;
+  const description =
+    board.code === "WA"
+      ? "Washington contractor lookup: verify a contractor free with the official L&I (Labor & Industries) search. Check LNI license status, bond, insurance, and complaints before you hire."
+      : `Verify a ${board.state} contractor's license free with the official ${board.boardName} search. Check license status, classifications, and disciplinary actions before you hire.`;
   return {
     title,
     description,

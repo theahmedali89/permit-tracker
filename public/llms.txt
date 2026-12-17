@@ -1,0 +1,17 @@
+# Permit Warden
+
+> Permit, license, and inspection deadline tracking for U.S. contractors, with a free AHJ (Authority Having Jurisdiction) directory linking official permit portals in all 50 states.
+
+## Free tools
+- [AHJ directory](https://permitwarden.com/ahj): official permit portals by state and city
+- [License lookup](https://permitwarden.com/tools/license-lookup): verify contractor licenses with official state boards
+- [APN / parcel lookup](https://permitwarden.com/tools/parcel-lookup)
+- [Noise ordinance lookup](https://permitwarden.com/tools/noise-ordinance-lookup)
+- [Shed permit checker](https://permitwarden.com/tools/shed-permit-checker)
+- [Permit fee calculator](https://permitwarden.com/tools/permit-fee-calculator)
+- [Permit timeline calculator](https://permitwarden.com/tools/permit-timeline-calculator)
+
+## Guides
+- [Blog](https://permitwarden.com/blog)
+- [Glossary](https://permitwarden.com/glossary)
+- [Verified sources](https://permitwarden.com/verified-sources): how facts are checked against official sources

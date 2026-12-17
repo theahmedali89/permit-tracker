@@ -103,6 +103,19 @@ export default function LandingPage() {
                 </div>
               </div>
             </nav>
+            <details className="relative md:hidden">
+              <summary className="flex cursor-pointer list-none items-center rounded-lg border border-gray-300 px-3 py-2 text-sm font-medium dark:border-white/20" aria-label="Open menu">Menu</summary>
+              <nav className="absolute right-0 top-full z-30 mt-2 w-56 rounded-xl border border-gray-200 bg-white p-2 shadow-lg dark:border-white/10 dark:bg-gray-900">
+                <a href="#features" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">Features</a>
+                <Link href="/ahj" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">AHJ directory</Link>
+                <Link href="/tools" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">Free tools</Link>
+                <Link href="/tools/license-lookup" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">License lookup</Link>
+                <Link href="/tools/parcel-lookup" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">APN lookup</Link>
+                <Link href="/blog" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">Blog</Link>
+                <Link href="/pricing" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">Pricing</Link>
+                <a href="#faq" className="block rounded-lg px-3 py-2 text-sm hover:bg-gray-50 dark:hover:bg-white/5">FAQ</a>
+              </nav>
+            </details>
             <div className="flex items-center gap-3">
               <ThemeToggle />
               <Link href="/signin" className="text-sm font-medium text-gray-600 hover:text-gray-900 dark:text-gray-300 dark:hover:text-white">
